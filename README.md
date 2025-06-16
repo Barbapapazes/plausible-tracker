@@ -59,7 +59,7 @@ The extensions are the features that are not included in the core tracker.
 
 Current extensions:
 
-- [Auto pageview tracking](hhttps://plausible.io/docs/pageview-goals)
+- [Pageview tracking](hhttps://plausible.io/docs/pageview-goals)
 - [Outbound link click tracking](https://plausible.io/docs/outbound-link-click-tracking)
 - [File downloads tracking](https://plausible.io/docs/file-downloads-tracking)
 
